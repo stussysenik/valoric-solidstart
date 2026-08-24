@@ -1,0 +1,1 @@
+import{t}from"./web-DR2wqybp.js";var e=t('<div class="flex items-center justify-center vh-100"><div class=text-center><div class="font-serif text-4xl mb-2">404</div><div class="text-ink-30 text-xs">Page not found');const a=()=>e();export{a as default};

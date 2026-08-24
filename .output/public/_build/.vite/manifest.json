@@ -1,0 +1,45 @@
+{
+  "_StatusStrip-DgnnfcAA.js": {
+    "file": "assets/StatusStrip-DgnnfcAA.js",
+    "name": "StatusStrip",
+    "imports": [
+      "_web-DR2wqybp.js"
+    ]
+  },
+  "_web-DR2wqybp.js": {
+    "file": "assets/web-DR2wqybp.js",
+    "name": "web"
+  },
+  "src/routes/[...404].tsx?pick=default&pick=$css": {
+    "file": "assets/_...404_-D4dB_LAi.js",
+    "name": "_...404_",
+    "src": "src/routes/[...404].tsx?pick=default&pick=$css",
+    "isEntry": true,
+    "imports": [
+      "_web-DR2wqybp.js"
+    ]
+  },
+  "src/routes/index.tsx?pick=default&pick=$css": {
+    "file": "assets/index-BoWxqO4W.js",
+    "name": "index",
+    "src": "src/routes/index.tsx?pick=default&pick=$css",
+    "isEntry": true,
+    "imports": [
+      "_web-DR2wqybp.js",
+      "_StatusStrip-DgnnfcAA.js"
+    ]
+  },
+  "virtual:$vinxi/handler/client": {
+    "file": "assets/client-CtIOrgmB.js",
+    "name": "client",
+    "src": "virtual:$vinxi/handler/client",
+    "isEntry": true,
+    "imports": [
+      "_web-DR2wqybp.js",
+      "_StatusStrip-DgnnfcAA.js"
+    ],
+    "css": [
+      "assets/client-BwcikGqN.css"
+    ]
+  }
+}

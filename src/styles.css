@@ -1,0 +1,178 @@
+@import "tachyons/css/tachyons.min.css";
+
+@layer base {
+  :root {
+    --paper-0: #fdfbf7;
+    --paper-5: #f8f5f0;
+    --paper-10: #f0ede6;
+    --paper-20: #e8e4dc;
+    --ink-0: #1a1916;
+    --ink-10: #3d3b36;
+    --ink-20: #5c5950;
+    --ink-30: #8a8679;
+    --hairline: 1px solid var(--paper-20);
+    --row-h: 24px;
+    --panel-w: 240px;
+    --strip-h: 20px;
+    --rail-h: 32px;
+    --toolbar-h: 32px;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--ink-0);
+    background: var(--paper-0);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--paper-20);
+  }
+}
+
+@layer components {
+  /* ── Face Law: monochrome carries the interface ── */
+  .chrome {
+    background: var(--paper-5);
+    border-color: var(--paper-20);
+  }
+
+  .chrome-panel {
+    background: var(--paper-10);
+    border: var(--hairline);
+    border-radius: 4px;
+  }
+
+  .chrome-row {
+    height: var(--row-h);
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1;
+    user-select: none;
+  }
+
+  .chrome-btn {
+    height: 20px;
+    padding: 0 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    line-height: 1;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 80ms ease;
+    border: none;
+    background: transparent;
+    color: var(--ink-0);
+  }
+
+  .chrome-btn:hover {
+    background: var(--paper-20);
+  }
+
+  .chrome-btn--active {
+    background: var(--paper-20);
+    color: var(--ink-0);
+  }
+
+  .hairline {
+    border-color: var(--paper-20);
+    border-width: 1px;
+  }
+
+  .hairline-t {
+    border-top: var(--hairline);
+  }
+
+  .hairline-b {
+    border-bottom: var(--hairline);
+  }
+
+  .hairline-r {
+    border-right: var(--hairline);
+  }
+
+  .hairline-l {
+    border-left: var(--hairline);
+  }
+
+  /* ── Crayons: only mark state ── */
+  .crayon-grammar {
+    color: #2563eb;
+  }
+  .crayon-golem {
+    color: #7c3aed;
+  }
+  .crayon-alive {
+    color: #059669;
+  }
+  .crayon-refusal {
+    color: #dc2626;
+  }
+
+  /* ── Canvas ── */
+  .canvas-bg {
+    background: var(--paper-0);
+    background-image:
+      radial-gradient(circle, var(--paper-20) 1px, transparent 1px);
+    background-size: 8px 8px;
+  }
+
+  /* ── Node ── */
+  .node {
+    position: absolute;
+    border: 1px solid var(--paper-20);
+    background: var(--paper-0);
+    border-radius: 4px;
+    transition: border-color 80ms ease;
+  }
+
+  .node:hover {
+    border-color: var(--ink-30);
+  }
+
+  .node--selected {
+    border-color: var(--ink-0);
+    box-shadow: 0 0 0 1px var(--ink-0);
+  }
+
+  .node-label {
+    font-size: 10px;
+    font-family: "IBM Plex Mono", monospace;
+    color: var(--ink-20);
+    padding: 4px 6px;
+    pointer-events: none;
+  }
+
+  /* ── Status strip ── */
+  .status-strip {
+    height: var(--strip-h);
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 10px;
+    font-family: "IBM Plex Mono", monospace;
+    color: var(--ink-20);
+    background: var(--paper-0);
+    border-top: var(--hairline);
+  }
+
+  .status-value {
+    color: var(--ink-0);
+  }
+}
